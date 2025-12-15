@@ -31,5 +31,5 @@ logs/*
 /target/
 *.json
 !tripExample.json
-*.xml
+.xml
 !tripExample.xml
